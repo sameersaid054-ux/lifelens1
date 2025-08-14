@@ -1,0 +1,119 @@
+{
+  "project_info": {
+    "project_number": "141440353433",
+    "firebase_url": "https://lifelens-123456-default-rtdb.firebaseio.com",
+    "project_id": "lifelens-123456",
+    "storage_bucket": "lifelens-123456.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141440353433:android:4e612c42d45e65ab2d2408",
+        "android_client_info": {
+          "package_name": "com.example.lifelens"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "141440353433-arnspk7v271j8gkrah212d2q9b9oci5f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0rNnzRl3bOtKBSSg5bwfLsbukFihjDLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "141440353433-arnspk7v271j8gkrah212d2q9b9oci5f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "141440353433-9pgqe71kkefcqv37ggrknlhn64crgibq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sameer.lifelens"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141440353433:android:5821cddded37f4ad2d2408",
+        "android_client_info": {
+          "package_name": "com.example.lifelens1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "141440353433-arnspk7v271j8gkrah212d2q9b9oci5f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0rNnzRl3bOtKBSSg5bwfLsbukFihjDLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "141440353433-arnspk7v271j8gkrah212d2q9b9oci5f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "141440353433-9pgqe71kkefcqv37ggrknlhn64crgibq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sameer.lifelens"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141440353433:android:8d8d39fea2f544b22d2408",
+        "android_client_info": {
+          "package_name": "com.sameer.lifelens"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "141440353433-arnspk7v271j8gkrah212d2q9b9oci5f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0rNnzRl3bOtKBSSg5bwfLsbukFihjDLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "141440353433-arnspk7v271j8gkrah212d2q9b9oci5f.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "141440353433-9pgqe71kkefcqv37ggrknlhn64crgibq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sameer.lifelens"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,128 @@
+name: lifelens1
+description: "LifeLens social app for sharing photos, videos, and audio with friends and family."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  image_editor_plus: ^0.2.6
+
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+
+   # Location
+  geolocator: ^11.0.0
+  geocoding: ^3.0.0
+
+  # UI helpers
+  reorderables: ^0.6.0
+
+  # Firebase
+  firebase_core: ^2.30.0
+  firebase_auth: ^4.17.6
+  cloud_firestore: ^4.15.4
+  firebase_storage: ^11.7.4
+
+  #google signin
+  google_sign_in: ^6.2.1
+
+  photo_manager: ^3.3.1
+  image_picker: ^1.0.0
+  uuid: ^4.4.0
+
+  # Storage, Files & Media
+  shared_preferences: ^2.2.2
+  cached_network_image: ^3.3.1
+
+  #superbase
+  supabase_flutter: ^2.0.8
+
+  # State Management
+  file_picker: ^8.0.6 
+  path: ^1.9.0
+  flutter_colorpicker: ^1.1.0
+
+  # Camera & Video
+  camera: ^0.10.5+7
+  video_player: ^2.5.1
+  chewie: ^1.4.2
+
+  # Audio
+  just_audio: ^0.9.36
+  audioplayers: ^6.0.0
+
+  # Utilities
+  http: ^0.13.6
+  intl: ^0.18.0
+  vibration: ^1.8.4
+  flutter_image_compress: ^2.3.0
+
+
+dependency_overrides:
+  vibration: ^1.8.4
+  
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/logo.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/splash_logo.png
+    - assets/images/onboarding1.png
+    - assets/images/onboarding2.png
+    - assets/images/onboarding3.png
+    - assets/images/onboarding4.png
+    - assets/images/sunset.jpg
+    - assets/images/city.jpg
+    - assets/images/festival.jpg
+    - assets/images/mountain.jpg
+    - assets/images/beach.jpg
+    - assets/images/avatar_1.png
+    - assets/images/avatar_2.png
+    - assets/images/avatar_3.png
+    - assets/images/avatar_4.png
+    - assets/images/avatar_5.png
+    - assets/images/avatar_6.png
+    - assets/icons/book.png
+    - assets/icons/music.png
+    - assets/icons/zen.png
+    - assets/icons/idea.png
+    - assets/sounds/notify.mp3
+  fonts:
+    - family: Pacifico
+      fonts:
+        - asset: assets/fonts/Pacifico-Regular.ttf
+    - family: Lobster
+      fonts:
+        - asset: assets/fonts/Lobster-Regular.ttf
+    - family: DancingScript
+      fonts:
+        - asset: assets/fonts/DancingScript-Regular.ttf
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts/Oswald-Regular.ttf
+    - family: PlayfairDisplay
+      fonts:
+        - asset: assets/fonts/PlayfairDisplay-Regular.ttf
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-Regular.ttf
